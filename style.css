@@ -1,0 +1,47 @@
+<style>
+  .clients-section {
+    text-align: center;
+    padding: 80px 0;
+    background: #fff;
+    overflow: hidden;
+  }
+
+  .clients-title {
+    font-size: 5em;
+    font-weight: bold;
+    margin-bottom: 60px;
+    color: #222;
+  }
+
+  .clients-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .clients-track {
+    display: flex;
+    width: calc(250px * 16); /* approximate width based on image size and count */
+    animation: scroll 30s linear infinite;
+  }
+
+  .clients-track img {
+    height: 80px;
+    margin: 0 40px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+
+  .clients-track img:hover {
+    transform: scale(1.1);
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+</style>
